@@ -11,6 +11,7 @@ const en = {
     permissions: 'Role',
     inviteCode: 'Invite Code',
     SystemSettings: 'System Settings',
+    mailApi: 'Mail API',
     noMoreData: 'No more data',
     noMessagesFound: 'No messages found',
     addAccount: 'Add email address',

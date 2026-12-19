@@ -88,6 +88,15 @@ const routers = {
             name: 'sys-setting',
             menu: true
         }
+    }, {
+        path: '/mail-api',
+        name: 'mail-api',
+        component: () => import('@/views/mail-api/index.vue'),
+        meta: {
+            title: 'mailApi',
+            name: 'mail-api',
+            menu: true
+        }
     }],
     'reg-key:query': [{
         path: '/invite-code',

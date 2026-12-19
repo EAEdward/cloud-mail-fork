@@ -68,6 +68,11 @@
           <Icon icon="eos-icons:system-ok-outlined" width="18" height="18" style="margin-left: 2px" />
           <span class="menu-name" style="margin-left: 17px">{{$t('SystemSettings')}}</span>
         </el-menu-item>
+        <el-menu-item @click="router.push({name: 'mail-api'})" index="mail-api" v-perm="'setting:query'"
+                      :class="route.meta.name === 'mail-api' ? 'choose-item' : ''">
+          <Icon icon="fluent:plug-connected-20-regular" width="20" height="20" style="margin-left: 1px" />
+          <span class="menu-name" style="margin-left: 16px">{{$t('mailApi')}}</span>
+        </el-menu-item>
       </el-menu>
     </div>
   </el-scrollbar>

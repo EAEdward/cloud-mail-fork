@@ -26,3 +26,6 @@ mail-vue/dist
 .wrangler
 .venv
 git-tools.js
+.pnpm-store/
+mail-worker/wrangler.local.toml
+mail-api/wrangler.jsonc
